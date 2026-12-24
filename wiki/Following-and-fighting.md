@@ -13,10 +13,10 @@ Open the **three dots** on the first page.
 
 A mate you told to stay does not fight and does not sit down to rest.
 
-**Everybody stays** and **Everybody follows** are there while you have Move on for somebody. They count for every mate who is out and has Move on, and the answer names whom they do not reach.
+**Everybody stays** and **Everybody follows** are there while you have Move on for somebody. They count for every mate who is out and has Move on, and the answer names those Gambits runs, because they are not reached.
 
 **When they fight and rest** opens what you have set in XI Forever's own menu: Engage, Defend the party, Rest and Idle. It is only shown here. You change it over there.
 
 ## A mate stands far behind you
 
-XI Forever lets mates walk behind you in a line. If the near places are taken while you walk, a mate can stop up to about 13 yalms back, and comes along when you walk on. If a mate does not come along, please tell me.
+XI Forever lets mates walk behind you in a line. If the near places are taken while you walk, a mate can stop more than 10 yalms back, and comes along when you walk on. If a mate does not come along, please tell me.

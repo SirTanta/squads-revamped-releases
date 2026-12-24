@@ -30,6 +30,6 @@ No mates yet? Make one in chat: `!squad new Bob WAR`
 
 ![A recall and its record](images/recall.gif)
 
-A recall is a dismiss and a call in one click. The rows count the seconds. Afterwards one line says how many came back and how long it took. The small arrow before it opens what came of each mate, for the last ten recalls. The bin clears them.
+A recall is a dismiss and a call in one click. The rows count the seconds. Afterwards one line says how many came back and how long it took. The small arrow before it opens what came of each mate, for the last ten recalls. The bin beside it, there while they are shown, clears them.
 
 A recall does not start in a fight. XI Forever's waits count for it, unless you switched them off under [Limits](Limits).

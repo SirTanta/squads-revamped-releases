@@ -1,6 +1,6 @@
 # Questions and trouble
 
-**There is no Squads tab.** Type `/suite`, open **+ Add-ons** and press **Load** beside SquadsRevamped. If it is not in the list, start the setup again and look whether it is ON.
+**There is no Squads tab.** Type `/suite`, open **+ Add-ons** and press **Load** beside SquadsRevamped. After `/suite safe` type `/suite safe off` first. If it is not in the list, start the setup again and look whether it is ON.
 
 **A mate cannot be called.** The answer says why: the call timer, a fall, a venture, a full party or the Mog House. See [Limits](Limits).
 
