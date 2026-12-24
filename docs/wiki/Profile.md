@@ -1,6 +1,8 @@
 # Profile
 
-![Gear, skills and merits](images/profile.gif)
+![Gear, skills and merits](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-profile.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 **Actions**, then **Profile**, for a mate who is out.
 

@@ -2,13 +2,21 @@
 
 **Who is in your squad: call, dismiss, recall, and saved squads.**
 
-I made Squads because I wanted my whole squad on one page. It is a free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. This is version 0.1.4, an alpha.
+A free, unofficial add-on of TantaSuite for XI Forever Offline v0.5.0. Version 0.1.4, an alpha.
 
-![Calling the whole squad](images/call-all.gif)
+> I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game and on the test server. It is an alpha, so please expect rough edges.
 
-> **What I tested.** I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game and on the test server. It is an alpha, so please expect rough edges.
+![Calling the whole squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-call-all.gif)
 
-The pictures are drawn by the add-on's own code outside the game. The mates in them are made up.
+*A drawing with made-up mates, not a picture from the game.*
+
+## What it is
+
+Squads puts your whole squad on one page of the TantaSuite window. You call everybody or one mate, send them home, keep saved squads, and decide for each mate who does the walking: Squads or XI Forever.
+
+## Why
+
+I play XI Forever Offline myself and just wanted to do my own thing and have the freedom and flexibility to do it: my whole squad on one page, and a say in who walks where.
 
 ## What it does
 
@@ -21,7 +29,7 @@ The pictures are drawn by the add-on's own code outside the game. The mates in t
 - The order of **Call all**, a change of a mate's main and support job, and a bot player of your party as a new squad mate.
 - XI Forever's chat lines about recruits read as Squads while it is loaded.
 
-Every window and every button is explained in the [wiki](../../wiki).
+Every window and every button is explained in the [wiki](https://github.com/SirTanta/squads-revamped-releases/wiki).
 
 ## What you need
 
@@ -37,7 +45,7 @@ Every window and every button is explained in the [wiki](../../wiki).
 4. In the launcher open **OPTIONS**, **Addons** and check that **TantaSuite_Core** and **TantaSuite_SquadsRevamped** are ticked.
 5. Start the game. Press the small **TantaSuite** button, or type `/suite`.
 
-Keep the unpacked folder: the way back is in its setup. More in the wiki: [Install](../../wiki/Install).
+Keep the unpacked folder: the way back is in its setup. More in the wiki: [Install](https://github.com/SirTanta/squads-revamped-releases/wiki/Install).
 
 ## Take it back
 
@@ -50,9 +58,39 @@ Keep the unpacked folder: the way back is in its setup. More in the wiki: [Insta
 - Only New mates can be called, sent home and moved.
 - Changing all five mates of a full party with a saved squad takes five clicks. I did that on purpose, so you never stand there alone.
 - A mate who follows can stop more than 10 yalms behind you, and comes along when you walk on. That is how XI Forever's line works.
+- In somebody else's world some of it is refused, such as raising a merit. I have not tried Squads there.
 
-## Thank you, and the licence
+More: [Known issues](https://github.com/SirTanta/squads-revamped-releases/wiki/Known-issues).
 
-Squads begins from the squad code of XI Forever Offline v0.5.0. I would not have a squad to manage without their work, and I am grateful for it. They did not make this add-on and do not support it, so please bring problems with it to me and not to them.
+## How each release is checked
 
-Free software under the GPL-3.0. See [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md). Final Fantasy XI belongs to Square Enix.
+1. Offline tests.
+2. Planted faults that the tests must catch.
+3. Install, update and rollback rehearsals.
+4. A full server test on a test world.
+5. Side-by-side tests with all add-ons together.
+6. An independent review.
+7. Then play testing in the game.
+
+What this version has really passed is on the page Verification of the [TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet), and for Squads alone on [What was tested](https://github.com/SirTanta/squads-revamped-releases/wiki/What-was-tested).
+
+## Part of TantaSuite
+
+Squads is one add-on of TantaSuite, a small box of optional add-ons.
+
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+
+## One person
+
+My goal is fewer, more careful updates that don't break your game, so you rarely need Rollback. It's there if you do.
+
+TantaSuite is a one-person project. That's why updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
+
+## Credit and licence
+
+Squads begins from the squad code of XI Forever Offline v0.5.0. I would not have a squad to manage without that work, and I am grateful for it. Everything that was taken is listed in [LICENSE-AND-CREDITS](https://github.com/SirTanta/squads-revamped-releases/blob/main/LICENSE-AND-CREDITS.md).
+
+It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+
+Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

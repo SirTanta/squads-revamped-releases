@@ -1,6 +1,8 @@
 # Following and fighting
 
-![Behind the three dots](images/more.gif)
+![Behind the three dots](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-more.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 Open the **three dots** on the first page.
 

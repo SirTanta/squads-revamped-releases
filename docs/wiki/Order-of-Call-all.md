@@ -1,6 +1,8 @@
 # Order of Call all
 
-![Changing the order](images/call-order.gif)
+![Changing the order](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-call-order.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 **Three dots**, then **Order of "Call all"**.
 

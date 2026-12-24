@@ -1,6 +1,8 @@
 # Change job
 
-![Change job](images/change-job.gif)
+![Change job](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-change-job.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 **Actions**, then **Change job**, for a New mate at home or out.
 

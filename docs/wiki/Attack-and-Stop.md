@@ -1,6 +1,8 @@
 # Attack and Stop
 
-![Attack my target and Stop](images/attack-and-stop.gif)
+![Attack my target and Stop](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-attack-and-stop.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 These two buttons are on the first page while somebody is out.
 

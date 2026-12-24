@@ -1,6 +1,8 @@
 # Add a bot player
 
-![A bot player joins](images/add-a-bot-player.gif)
+![A bot player joins](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-add-a-bot-player.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 Invite a bot player into your party first. Then open the **three dots** and **Add a bot player**.
 
