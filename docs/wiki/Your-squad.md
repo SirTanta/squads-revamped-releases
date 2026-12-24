@@ -1,6 +1,8 @@
 # Your squad
 
-![Calling the whole squad](images/call-all.gif)
+![Calling the whole squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-call-all.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 This is the first page of the tab.
 
@@ -28,7 +30,9 @@ No mates yet? Make one in chat: `!squad new Bob WAR`
 
 ## Recall
 
-![A recall and its record](images/recall.gif)
+![A recall and its record](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-recall.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 A recall is a dismiss and a call in one click. The rows count the seconds. Afterwards one line says how many came back and how long it took. The small arrow before it opens what came of each mate, for the last ten recalls. The bin beside it, there while they are shown, clears them.
 

@@ -2,7 +2,9 @@
 
 A saved squad, or preset, is a list of who comes. It changes no jobs, gear, food or gambits. You can have 5.
 
-![Calling a saved squad](images/presets.gif)
+![Calling a saved squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-presets.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 No preset yet? **Make a preset** is at the bottom of the first page.
 
@@ -19,7 +21,9 @@ If somebody does not come, the answer says why: a call timer, a fall, a venture 
 
 ## Edit presets
 
-![Edit presets](images/edit-presets.gif)
+![Edit presets](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-edit-presets.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 Open the **three dots**, then **Edit presets**.
 

@@ -1,0 +1,12 @@
+# Known issues
+
+Version 0.1.4 is an alpha. This is what I know about.
+
+- **Only New mates.** A Classic mate is shown and left alone, because on XI Forever v0.5.0 calling one can close the game.
+- **Five clicks for a full change.** A saved squad in a full party swaps one mate for each click.
+- **A mate far back.** A mate who follows can stop more than 10 yalms behind you, and comes along when you walk on. If a mate does not come along, switch **Move** off for that mate.
+- **Somebody else's world.** I have not tried Squads there.
+- **Words.** The tab speaks of every mate as if they were a woman. That is only the wording of this version.
+- **Not everything was played.** See [What was tested](What-was-tested).
+
+Something else is odd? See [Questions and trouble](Questions-and-trouble) first. Where to report a problem: TO CONFIRM.

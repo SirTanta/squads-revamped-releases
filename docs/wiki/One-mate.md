@@ -1,6 +1,8 @@
 # One mate
 
-![Move, Stay and Follow](images/one-mate.gif)
+![Move, Stay and Follow](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-one-mate.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
 
 Press **Actions** on a mate's row. In a narrow window there is one button above the list instead, with the name of the mate you selected. The menu shows what that mate can do now. What waits says how long.
 
