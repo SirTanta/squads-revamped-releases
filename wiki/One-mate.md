@@ -1,0 +1,24 @@
+# One mate
+
+![Move, Stay and Follow](images/one-mate.gif)
+
+Press **Actions** on a mate's row. The menu shows what that mate can do now. What waits says how long.
+
+| Entry | What it does |
+|---|---|
+| **Call** | Calls this mate alone. |
+| **Move** ON or OFF | ON: Squads does the walking outside a fight. OFF: XI Forever does it, as always. |
+| **Stay** | The mate stands where it is. Only with Move on. |
+| **Follow** | The mate comes with you again. |
+| **Recall** | Home and straight back. |
+| **Dismiss** | Sends this mate home. |
+| **Profile** | Gear, numbers, skills and merits. See [Profile](Profile). |
+
+## What Move does, and what it does not
+
+I kept this small on purpose. Squads only does the walking: follow, at the distance you choose, or stay. Spells, abilities, weapon skills and fights stay with XI Forever, or with Gambits if you use it.
+
+- In a new area everybody follows again.
+- **Stay** is remembered when you log out and in. After you unload Squads everybody follows as before.
+- While Gambits runs a mate, Squads keeps its hands off that mate, and the row says so.
+- Your own character is never moved by Squads.
