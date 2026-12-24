@@ -4,7 +4,7 @@
 
 I made Squads because I wanted my whole squad on one page. It is a free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. This is version 0.1.4, an alpha.
 
-![Calling the whole squad](wiki/images/call-all.gif)
+![Calling the whole squad](images/call-all.gif)
 
 > **What I tested.** I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game. It is an alpha, so please expect rough edges.
 
