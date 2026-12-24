@@ -13,4 +13,4 @@ Keep the unpacked folder. The way back is in its setup.
 
 **Update:** close the game and stop the server, unpack the newer package and do the same again.
 
-Nothing in the game changes just because Squads is installed or loaded. Nobody is moved before you switch **Move** on for a mate.
+Loading Squads moves nobody. It changes only XI Forever's chat lines about recruits and its own Call and Dismiss, see [Chat and menus](Chat-and-menus). Your mates walk as before until you switch **Move** on for one.

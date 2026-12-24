@@ -11,6 +11,6 @@
 
 **Skills**: those that can still rise come first, with the cap. Those at their cap are behind a second line. "(own 95)" is the skill without gear.
 
-**Merits**, from level 75 on or when the mate has merit points. **+** says what the next step costs. The first click asks **Sure?**, the second one spends the points. **A point you spend is spent for good.** It does not work in a fight, and not while your own merits count for the mate in your world.
+**Merits**, from level 75 on or when the mate has merit points. **+** says what the next step costs. The first click asks **Sure?**, the second one spends the points. **A point you spend is spent for good.** It does not work in a fight, in somebody else's world, or while your own merits count for the mate in your world.
 
 Everything else on this page only shows. It changes nothing.

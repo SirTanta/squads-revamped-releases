@@ -21,4 +21,4 @@ Your whole squad on one page. This wiki shows every window of the **Squads** tab
 - [The way back](The-way-back)
 - [What was tested](What-was-tested)
 
-The pictures are drawn by the add-on's own code outside the game, and the mates in them are made up. In the game the tab shows job pictures and gear pictures of your own files.
+The pictures are drawn by the add-on's own code outside the game, and the mates in them are made up. In the game the job and gear pictures come from your own game files.
