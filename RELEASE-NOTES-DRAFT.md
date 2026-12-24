@@ -1,10 +1,14 @@
-# Squads Revamped 0.1.4 (alpha), draft
+# Squads Revamped 0.1.4 (alpha)
 
-For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. **Not released.** TO CONFIRM: date, file name and SHA-256.
+Squads puts your whole squad on one page of the TantaSuite window: call, dismiss, recall, saved squads, and who walks whom.
 
-> I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a test server without a game window. Version 0.1.4 was tried offline.
+For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. File, date and SHA-256: TO CONFIRM.
 
-## New since 0.1.3
+> I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game. It is an alpha, so please expect rough edges.
+
+## What is new
+
+Since 0.1.3:
 
 - While Squads is loaded, XI Forever's chat lines about recruits read as Squads. "[Recruit] Bob is on the way." becomes "[Squads] Bob is on the way." Nothing is hidden, and when you unload Squads the old words are back.
 - While Squads is loaded, XI Forever's own Call and Dismiss answer that Squads does this now. They stay open for Classic mates and Trusts, and all of it is back when you unload Squads.
@@ -15,6 +19,37 @@ For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. **Not released.** TO CONFIRM
 - Changing all five mates of a full party with a saved squad takes five clicks.
 - XI Forever's own menu windows keep their words. Only chat lines change.
 
-## The way back
+## How this release was checked
 
-Type `/suite safe` in the game (`/suite safe off` ends it), or use **Rollback** or **Back to how it was before TantaSuite** in the setup. Keep the unpacked folder.
+1. Offline tests.
+2. Planted faults that the tests must catch.
+3. Install, update and rollback rehearsals.
+4. A full server test on a test world.
+5. Side-by-side tests with all add-ons together.
+6. An independent review.
+7. Then play testing in the game.
+
+What this version has really passed is on the page Verification of the [TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet), and for Squads alone on [What was tested](https://github.com/SirTanta/squads-revamped-releases/wiki/What-was-tested).
+
+## Install and the way back
+
+1. Close the game. Press **STOP** in the launcher and close the launcher.
+2. Unpack the whole ZIP and start **TantaSuite Setup.bat**. Switch **SquadsRevamped** to **ON** and press **Install selected**.
+3. Start the game and type `/suite`.
+
+The way back: `/suite safe` in the game (`/suite safe off` ends it), or **More actions**, **Rollback** in the setup, or **Back to how it was before TantaSuite**. Keep the unpacked folder.
+
+## Part of TantaSuite
+
+Squads is one add-on of TantaSuite, a small box of optional add-ons.
+
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+
+## Credit and licence
+
+Squads begins from the squad code of XI Forever Offline v0.5.0. I would not have a squad to manage without that work, and I am grateful for it. Everything that was taken is listed in [LICENSE-AND-CREDITS](https://github.com/SirTanta/squads-revamped-releases/blob/main/LICENSE-AND-CREDITS.md).
+
+It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+
+Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.
