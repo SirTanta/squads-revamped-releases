@@ -17,4 +17,4 @@ For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. **Not released.** TO CONFIRM
 
 ## The way back
 
-Type `/suite safe` in the game, or use **Rollback** or **Back to how it was before TantaSuite** in the setup. Keep the unpacked folder.
+Type `/suite safe` in the game (`/suite safe off` ends it), or use **Rollback** or **Back to how it was before TantaSuite** in the setup. Keep the unpacked folder.

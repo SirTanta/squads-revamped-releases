@@ -39,7 +39,7 @@ Keep the unpacked folder: the way back is in its setup. More in the wiki: [Insta
 
 ## Take it back
 
-- **In the game:** type `/suite safe`. Every add-on is unloaded and your mates go back to XI Forever.
+- **In the game:** type `/suite safe`. Every add-on is unloaded and your mates go back to XI Forever. `/suite safe off` loads them again.
 - **The last change:** start the setup again, open **More actions** and choose **Rollback**.
 - **Everything:** press **Back to how it was before TantaSuite** in the setup.
 
@@ -47,7 +47,7 @@ Keep the unpacked folder: the way back is in its setup. More in the wiki: [Insta
 
 - Only New mates can be called, sent home and moved.
 - Changing all five mates of a full party with a saved squad takes five clicks. I did that on purpose, so you never stand there alone.
-- A mate who follows can stop a good way behind you, up to about 13 yalms, and comes along when you walk on. That is how XI Forever's line works.
+- A mate who follows can stop more than 10 yalms behind you, and comes along when you walk on. That is how XI Forever's line works.
 
 ## Thank you, and the licence
 
