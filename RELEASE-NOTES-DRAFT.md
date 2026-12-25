@@ -4,7 +4,7 @@ Squads puts your whole squad on one page of the TantaSuite window: call, dismiss
 
 For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. File, date and SHA-256: TO CONFIRM.
 
-> I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game and on the test server. It is an alpha, so please expect rough edges.
+> I have used an earlier test build in my own game. Version 0.1.4 passed 159 checks on a v0.5.0 test server that ran without a game window, and more than 500 offline tests. I have not played with 0.1.4 in the game yet. It is an alpha, so please expect rough edges.
 
 ## What is new
 
