@@ -8,7 +8,7 @@ XI Forever makes you wait a little between two calls of the same mate, and after
 
 - **No limits**: both of the next two at once.
 - **No call timer**: call a mate again at once.
-- **Call fallen mates anytime**: also in the same fight. The exp lost in the fall stays lost.
+- **Call fallen mates anytime**: XI Forever may still ask you to finish the fight first. The exp lost in the fall stays lost. On v0.5.0 a mate can come back in the same fight. On v0.5.7: TO CONFIRM.
 
 The page also says how long the waits are in your world.
 

@@ -1,6 +1,6 @@
 # Install
 
-You need XI Forever Offline **v0.5.0**, the game and the server, on Windows. The setup does not install on another version.
+You need XI Forever Offline **v0.5.0** or **v0.5.7 (TO CONFIRM)**, the game and the server, on Windows. The setup does not install on another version.
 
 1. Close the game. Press **STOP** in the launcher and close the launcher.
 2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest, any other place works too.
@@ -10,6 +10,8 @@ You need XI Forever Offline **v0.5.0**, the game and the server, on Windows. The
 6. If there is no **Squads** tab, open **+ Add-ons** and press **Load** beside SquadsRevamped.
 
 Keep the unpacked folder. The way back is in its setup.
+
+Moving your game from v0.5.0 to v0.5.7? Back up the database first. The page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of TantaSuite (not public yet) says how.
 
 **Update:** close the game and stop the server, unpack the newer package and do the same again.
 

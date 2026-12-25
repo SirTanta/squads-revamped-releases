@@ -1,10 +1,22 @@
-# Squads Revamped 0.1.4 (alpha)
+# Squads Revamped 0.1.4a (alpha, pre-release)
 
 Squads puts your whole squad on one page of the TantaSuite window: call, dismiss, recall, saved squads, and who walks whom.
 
-For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. File, date and SHA-256: TO CONFIRM.
+## Where it comes from
 
-> I have used an earlier test build in my own game. Version 0.1.4 passed 159 checks on a v0.5.0 test server that ran without a game window, and 513 offline tests of the add-on. I have not played with 0.1.4 in the game yet. It is an alpha, so please expect rough edges.
+Squads begins from the **squad code of XI Forever Offline**. Squad mates are their work: the mates as characters, how they are called and sent home, how they fight, rest and raise, and everything that is saved about them. Without that there would be nothing to manage, and I am grateful for it. That server stands on **[Phoenix](https://github.com/phoenixffxi/Phoenix)**, and Phoenix on **[LandSandBoat](https://github.com/LandSandBoat/server)**.
+
+- **Code from XI Forever Offline, changed by me:** the rules of a saved squad, the order and the free places for Call all, how a mate's numbers and skills are read, the follow distances, and many of the words. Their party presets, which my saved squads follow, name Dragus for the idea.
+- **Done by XI Forever's own functions when you click:** calling and dismissing, attack and stop, changing a job, merits, and adding a bot player.
+- **My part:** the page that brings it together, the choice for each mate of who does the walking, the recall with its record, and the switches for the waits. The steps themselves are taken by XI Forever's server.
+
+The XI Forever Offline team did not make Squads and does not support it. Please bring problems with it to me, not to them. The full list is in [LICENSE-AND-CREDITS](https://github.com/SirTanta/squads-revamped-releases/blob/main/LICENSE-AND-CREDITS.md).
+
+Squads is a part of **[TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)** (not public yet).
+
+For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. In the TantaSuite alpha. File, date and SHA-256: TO CONFIRM.
+
+> **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.4 passed 159 checks on a v0.5.0 test server that ran without a game window, and more than 500 offline tests. Since then only one sentence in the window has changed. I have not played with 0.1.4a in the game yet, so please expect rough edges.
 
 ## What is new
 
@@ -12,10 +24,10 @@ This is the first public release, so here is first everything Squads does, and t
 
 How each part was tried:
 
-- **Server**: passed with this version on a v0.5.0 test server that ran without a game window. What the window looks like was not part of it.
+- **Server**: passed with 0.1.4 on a v0.5.0 test server that ran without a game window. What the window looks like was not part of it.
 - **Offline**: tried with this version on a stand-in for the game only, never on a server or in the game.
 
-I have not tried any of it in the game with 0.1.4 yet.
+I have not tried any of it in the game with 0.1.4a yet. On v0.5.7: TO CONFIRM.
 
 ### Everything Squads does
 
@@ -60,6 +72,7 @@ Each part is explained in the [wiki](https://github.com/SirTanta/squads-revamped
 
 ### Changed since 0.1.3
 
+- Under **Call fallen mates anytime** the window now says that XI Forever may still ask you to finish the fight first. That is new in 0.1.4a, and the only difference to 0.1.4.
 - While Squads is loaded, XI Forever's own **Call** and **Dismiss** answer that Squads does this now. They stay open for Classic mates and Trusts, and all of it is back when you unload Squads. This part belongs to TantaSuite itself.
 - **Actions** is now there for a mate at home who still has to wait for the next call, because the job can be changed meanwhile.
 
@@ -83,8 +96,14 @@ Each part is explained in the [wiki](https://github.com/SirTanta/squads-revamped
 - **Change job:** if you have not unlocked a mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear. The window does not warn you yet.
 - **Change job** does nothing while the mate fights or has a pet out, and it says so. In some worlds a mate who is out changes only in a town. Dancer, Scholar, Geomancer and Rune Fencer cannot be chosen.
 - A bot friend who is not in your party is taken in with XI Forever's own menu, and so is letting a mate go.
+- **"XI Forever did not do all of it"** after a job change: XI Forever refused a part of it, and the old jobs were asked for again. The list shows what the mate has.
+- The window writes "Gambits" where it means my GambitsRevamped.
 - XI Forever's own menu windows, the launcher and the server log keep their words. Only chat lines change, and only those that come while Squads is loaded.
 - The tab speaks of every mate as if they were a woman. That is only the wording of this version.
+
+## What comes later
+
+Planned for after this alpha: more of what XI Forever's own menus do, inside the add-ons, quicker to load and easier to read. Which parts come first is not decided yet.
 
 ## Report a problem
 
@@ -121,12 +140,10 @@ Squads is one add-on of TantaSuite, a small box of optional add-ons.
 
 ## Source code
 
-The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
+The source code of this release is in the file `TantaSuite-<version>-source.zip` (name TO CONFIRM), beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 
 ## Credit and licence
 
-Squads begins from the squad code of XI Forever Offline v0.5.0. I would not have a squad to manage without that work, and I am grateful for it. Everything that was taken is listed in [LICENSE-AND-CREDITS](https://github.com/SirTanta/squads-revamped-releases/blob/main/LICENSE-AND-CREDITS.md).
-
-It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+Where Squads comes from stands at the top.
 
 Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.
