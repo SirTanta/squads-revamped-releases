@@ -18,11 +18,11 @@ The XI Forever Offline team did not make Squads and does not support it. Please 
 
 Squads is a part of **[TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)**, version 0.1.8. The download is there: [TantaSuite-0.1.8.zip](https://github.com/SirTanta/tantasuite-releases/releases). This repository has no file of its own.
 
-For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). Squads is version 0.1.4a, an alpha.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly). Squads is version 0.1.4a, an alpha.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
-**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. Nothing was played there. Nobody has played this version in the game yet.
+**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 
 A free, unofficial add-on of TantaSuite.
 
