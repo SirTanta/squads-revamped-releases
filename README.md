@@ -4,7 +4,7 @@
 
 A free, unofficial add-on of TantaSuite for XI Forever Offline v0.5.0. Version 0.1.4, an alpha.
 
-> I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game. It is an alpha, so please expect rough edges.
+> I have used an earlier test build in my own game. Version 0.1.4 passed 159 checks on a v0.5.0 test server that ran without a game window, and more than 500 offline tests. I have not played with 0.1.4 in the game yet. It is an alpha, so please expect rough edges.
 
 ![Calling the whole squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-call-all.gif)
 
@@ -25,6 +25,8 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - Up to 5 saved squads. A saved squad is who comes, nothing else.
 - Follow or stay for the mates you pick. Nobody is picked at the start.
 - A profile with gear, numbers and skills, and merits from level 75 on.
+- **Attack my target** and **Stop**, without drawing your own weapon.
+- The order of **Call all**, a change of a mate's main and support job, and a bot player of your party as a new squad mate.
 - XI Forever's chat lines about recruits read as Squads while it is loaded.
 
 Every window and every button is explained in the [wiki](https://github.com/SirTanta/squads-revamped-releases/wiki).

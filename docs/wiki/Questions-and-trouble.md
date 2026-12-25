@@ -14,4 +14,4 @@
 
 **A mate has things for me.** Make room in your bag and they are handed over. That is XI Forever's own rule.
 
-**Is my squad safe?** Squads keeps your saved squads and your choices in a file of its own. It writes nothing into your mates, except when you ask for it: a merit you raise. XI Forever's own functions do that.
+**Is my squad safe?** Squads keeps your saved squads and your choices in a file of its own. It writes nothing into your mates, except when you ask for it: a merit you raise, a job you change, a bot player you take in, the order you set. XI Forever's own functions do that.

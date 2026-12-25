@@ -2,7 +2,7 @@
 
 **Who is in your squad: call, dismiss, recall, and saved squads.**
 
-> I have used an earlier test build in my own game. Version 0.1.3 passed 84 checks on a v0.5.0 test server that ran without a game window. Version 0.1.4 was tried offline, on a stand-in for the game. It is an alpha, so please expect rough edges.
+> I have used an earlier test build in my own game. Version 0.1.4 passed 159 checks on a v0.5.0 test server that ran without a game window, and more than 500 offline tests. I have not played with 0.1.4 in the game yet. It is an alpha, so please expect rough edges.
 
 ![Calling the whole squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-call-all.gif)
 
@@ -28,6 +28,10 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - [Following and fighting](Following-and-fighting)
 - [Limits](Limits)
 - [Profile](Profile)
+- [Attack and Stop](Attack-and-Stop)
+- [Order of Call all](Order-of-Call-all)
+- [Change job](Change-job)
+- [Add a bot player](Add-a-bot-player)
 
 **When something is odd**
 

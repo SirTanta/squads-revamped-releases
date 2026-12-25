@@ -15,6 +15,7 @@ Press **Actions** on a mate's row. In a narrow window there is one button above 
 | **Recall** | Home and straight back. |
 | **Dismiss** | Sends this mate home. |
 | **Profile** | Gear, numbers, skills and merits. See [Profile](Profile). |
+| **Change job** | Main and support job. See [Change job](Change-job). |
 
 ## What Move does, and what it does not
 
