@@ -14,4 +14,4 @@ The page also says how long the waits are in your world.
 
 **What stays:** mates on a venture, 18 mates at most, the Mog House, no recall while a mate fights, and a short pause between two calls.
 
-**Iron, Steel and Silver** characters always keep their limits. I have not tried them in somebody else's world. Please leave them off there, because the waits are your host's choice.
+**Iron, Steel and Silver** characters always keep their limits. In somebody else's world your choices do not count, because the waits are your host's choice. I tried that offline only.
