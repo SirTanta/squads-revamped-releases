@@ -22,6 +22,7 @@ Since 0.1.3:
 - Only New mates can be called, sent home and moved. A Classic mate is shown and left alone.
 - Changing all five mates of a full party with a saved squad takes five clicks.
 - Alliances: an attack order with XI Forever's alliances switched on was tried offline only.
+- **Change job:** if you have not unlocked a mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear.
 - XI Forever's own menu windows keep their words. Only chat lines change.
 
 ## How this release was checked

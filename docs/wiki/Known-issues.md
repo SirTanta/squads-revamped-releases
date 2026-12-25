@@ -8,6 +8,7 @@ Version 0.1.4 is an alpha. This is what I know about.
 - **Somebody else's world.** I have not tried Squads there.
 - **Words.** The tab speaks of every mate as if they were a woman. That is only the wording of this version.
 - **Alliances.** An attack order with XI Forever's alliances switched on was tried offline only.
+- **A job you have not unlocked.** Change such a mate to another job, and the mate cannot go back until you have unlocked the old one. That is XI Forever's rule. The job keeps its level and gear. The window does not warn you yet. See [Change job](Change-job).
 - **Four jobs.** Dancer, Scholar, Geomancer and Rune Fencer cannot be chosen under **Change job**.
 - **Not everything was played.** See [What was tested](What-was-tested).
 
