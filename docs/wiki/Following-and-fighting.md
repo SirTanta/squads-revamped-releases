@@ -15,7 +15,7 @@ Open the **three dots** on the first page.
 
 A mate you told to stay does not fight and does not sit down to rest.
 
-**Everybody stays** and **Everybody follows** are there while you have Move on for somebody. They count for every mate who is out and has Move on, and the answer names those Gambits runs, because they are not reached.
+**Everybody stays** and **Everybody follows** are there while you have Move on for somebody. They count for every mate who is out and has Move on, and the answer names those GambitsRevamped runs, because they are not reached.
 
 **When they fight and rest** opens what you have set in XI Forever's own menu: Engage, Defend the party, Rest and Idle. It is only shown here. You change it over there.
 

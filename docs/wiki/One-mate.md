@@ -19,9 +19,9 @@ Press **Actions** on a mate's row. In a narrow window there is one button above 
 
 ## What Move does, and what it does not
 
-I kept this small on purpose. Squads only does the walking: follow, at the distance you choose, or stay. Spells, abilities, weapon skills and fights stay with XI Forever, or with Gambits if you use it. One thing to know: XI Forever's automatic gear sets, its weapon skill sets and its skillchain call-outs pause for a mate while Squads does the walking.
+I kept this small on purpose. Squads only does the walking: follow, at the distance you choose, or stay. Spells, abilities, weapon skills and fights stay with XI Forever, or with GambitsRevamped if you use it. One thing to know: XI Forever's automatic gear sets, its weapon skill sets and its skillchain call-outs pause for a mate while Squads does the walking.
 
 - In a new area everybody follows again.
 - **Stay** is remembered when you log out and in. After you unload Squads everybody follows as before.
-- While Gambits runs a mate, Squads keeps its hands off that mate, and the row says so.
+- While GambitsRevamped runs a mate, Squads keeps its hands off that mate, and the row says so.
 - Your own character is never moved by Squads.

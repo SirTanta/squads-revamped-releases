@@ -44,7 +44,7 @@ I have not tried any of it in the game with 0.1.4 yet.
 | Order of "Call all" | Who comes first | Server |
 | Change job | A mate's main and support job | Server |
 | Add a bot player | A bot player of your party becomes your squad mate | Server |
-| Together with Gambits | A mate Gambits runs is left alone, and the row says so | Offline |
+| Together with GambitsRevamped | A mate GambitsRevamped runs is left alone, and the row says so. In this version the window calls it "Gambits" for short | Offline |
 | Chat lines | XI Forever's lines about recruits read as Squads | Offline |
 | Unload | Every mate goes back to XI Forever | Server |
 

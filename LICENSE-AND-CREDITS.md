@@ -24,7 +24,7 @@ Squads begins from the squad code of XI Forever Offline v0.5.0 (GPL-3.0), which 
 | `bots_friends.lua`, `squad_recruits.lua` | Words only. |
 | `servermenu.lua` (author: XI: Forever Offline) | Labels, the names of the skills, the "Sure?" question and words. |
 
-The grid of gear, the numbers page and the list of chat kinds come from Gambits Revamped and GearRevamped by SirTanta, GPL-3.0.
+The grid of gear, the numbers page and the list of chat kinds come from GambitsRevamped and GearRevamped by SirTanta, GPL-3.0.
 
 The NOTICE file in the package has the full list, line by line.
 

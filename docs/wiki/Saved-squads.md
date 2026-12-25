@@ -1,6 +1,6 @@
 # Saved squads
 
-A saved squad, or preset, is a list of who comes. It changes no jobs, gear, food or gambits. You can have 5.
+A saved squad, or preset, is a list of who comes. It changes no jobs, gear or food, and nothing you set in Gambits or GambitsRevamped. You can have 5.
 
 ![Calling a saved squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-presets.gif)
 

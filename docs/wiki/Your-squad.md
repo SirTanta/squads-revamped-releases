@@ -16,7 +16,7 @@ This is the first page of the tab.
 
 **The list** has one row for each mate:
 - name, main job and support job with their levels
-- who does the walking: **XI Forever**, **Follows** or **Stays** when Squads does it, **Gambits** when Gambits runs the mate
+- who does the walking: **XI Forever**, **Follows** or **Stays** when Squads does it, **Gambits** when GambitsRevamped runs the mate (this version writes the short name)
 - in a fight or a rest: **Fights**, **Rests** or **Helps**. XI Forever moves the mate then.
 - HP and MP while the mate is out. A question mark means it is not known, for example at home.
 - how long a mate still has to wait before the next call
