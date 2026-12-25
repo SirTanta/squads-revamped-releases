@@ -16,15 +16,19 @@ Squads begins from the **squad code of XI Forever Offline**. Squad mates are the
 
 The XI Forever Offline team did not make Squads and does not support it. Please bring problems with it to me, not to them. The full list is in [LICENSE-AND-CREDITS](https://github.com/SirTanta/squads-revamped-releases/blob/main/LICENSE-AND-CREDITS.md).
 
-Squads is a part of **[TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)** (not public yet).
+Squads is a part of **[TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)**, version 0.1.8. The download is there: [TantaSuite-0.1.8.zip](https://github.com/SirTanta/tantasuite-releases/releases). This repository has no file of its own.
 
-For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. Version 0.1.4a, an alpha.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). Squads is version 0.1.4a, an alpha.
+
+**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
+
+**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. Nothing was played there. Nobody has played this version in the game yet.
 
 A free, unofficial add-on of TantaSuite.
 
-> **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.4 passed 159 checks on a v0.5.0 test server that ran without a game window, and more than 500 offline tests. Since then only one sentence in the window has changed. I have not played with 0.1.4a in the game yet, so please expect rough edges.
+> **This is an alpha.** I have used an earlier test build in my own game. This version passed 179 checks for Squads on a v0.5.0 test server, and its offline tests. Please expect rough edges.
 
-![Calling the whole squad](https://github.com/SirTanta/squads-revamped-releases/raw/main/docs/media/squads-call-all.gif)
+![Calling the whole squad](media/squads-call-all.gif)
 
 *A drawing with made-up mates, not a picture from the game.*
 
@@ -47,19 +51,19 @@ Every window and every button is explained in the [wiki](https://github.com/SirT
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM), the game and the server, on Windows. The setup does not install on another version.
-- The TantaSuite alpha it comes in (version TO CONFIRM). Squads is a tab in its window and does not run without it.
+- XI Forever Offline v0.5.0 or v0.5.7, the game and the server of the same version, on Windows. The setup does not install on another version.
+- TantaSuite 0.1.8, the alpha it comes in. Squads is a tab in its window and does not run without it.
 - New squad mates. Classic mates are shown and left alone.
 
 ## Install
 
 1. Close the game. Press **STOP** in the launcher and close the launcher.
-2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest.
+2. Download `TantaSuite-0.1.8.zip` from the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) and unpack the whole ZIP. Inside your XI Forever Offline folder is easiest.
 3. Start **TantaSuite Setup.bat**. Switch **SquadsRevamped** to **ON** and press **Install selected**.
 4. In the launcher open **OPTIONS**, **Addons** and check that **TantaSuite_Core** and **TantaSuite_SquadsRevamped** are ticked.
 5. Start the game. Press the small **TantaSuite** button, or type `/suite`.
 
-Moving your game from v0.5.0 to v0.5.7? Back up the database first. The page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of TantaSuite (not public yet) says how.
+**Stay on the version of XI Forever you have.** Its Update button takes the newest one, v0.5.8 at the moment, and TantaSuite does not work with that. More on the page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of TantaSuite.
 
 Keep the unpacked folder: the way back is in its setup. More in the wiki: [Install](https://github.com/SirTanta/squads-revamped-releases/wiki/Install).
 
@@ -67,7 +71,9 @@ Keep the unpacked folder: the way back is in its setup. More in the wiki: [Insta
 
 - **In the game:** type `/suite safe`. Every add-on is unloaded and your mates go back to XI Forever. `/suite safe off` loads them again.
 - **The last change:** start the setup again, open **More actions** and choose **Rollback**.
-- **Everything:** press **Back to how it was before TantaSuite** in the setup.
+- **Back to before the first install:** press **Back to how it was before TantaSuite** in the setup.
+
+The setup can refuse a way back after an update of XI Forever, or when a saved copy is damaged. **Remove everything** takes TantaSuite out then. See [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
 
 ## Known limits
 
@@ -94,14 +100,14 @@ Say which version you have, what you did and what happened. If there is one, add
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page Verification of the [TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet), and for Squads alone on [What was tested](https://github.com/SirTanta/squads-revamped-releases/wiki/What-was-tested).
+What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of TantaSuite, and for Squads alone on [What was tested](https://github.com/SirTanta/squads-revamped-releases/wiki/What-was-tested).
 
 ## Part of TantaSuite
 
 Squads is one add-on of TantaSuite, a small box of optional add-ons.
 
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 
@@ -111,7 +117,7 @@ TantaSuite is a one-person project. That's why updates come only on the 1st and 
 
 ## Source code
 
-The source code of this release is in the file `TantaSuite-<version>-source.zip` (name TO CONFIRM), beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
+The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
 
 ## Credit and licence
 

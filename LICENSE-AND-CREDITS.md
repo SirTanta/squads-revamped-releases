@@ -8,7 +8,7 @@ Squads Revamped is free software under the **GNU General Public License, version
 
 ## Source code
 
-The source code of this release is in the file `TantaSuite-<version>-source.zip` (name TO CONFIRM), beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
+The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
 
 ## Where it comes from
 
