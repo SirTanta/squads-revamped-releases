@@ -86,7 +86,7 @@ More: [Known issues](https://github.com/SirTanta/squads-revamped-releases/wiki/K
 
 ## Report a problem
 
-Found a problem? Open an issue: https://github.com/SirTanta/squads-revamped-releases/issues
+Found a problem? Open an issue: https://github.com/SirTanta/tantasuite-releases/issues
 
 Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
