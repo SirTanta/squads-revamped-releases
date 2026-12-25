@@ -12,4 +12,10 @@ Version 0.1.4 is an alpha. This is what I know about.
 - **Four jobs.** Dancer, Scholar, Geomancer and Rune Fencer cannot be chosen under **Change job**.
 - **Not everything was played.** See [What was tested](What-was-tested).
 
-Something else is odd? See [Questions and trouble](Questions-and-trouble) first. Where to report a problem: TO CONFIRM.
+Something else is odd? See [Questions and trouble](Questions-and-trouble) first.
+
+## Report a problem
+
+Found a problem? Open an issue: https://github.com/SirTanta/squads-revamped-releases/issues
+
+Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.

@@ -25,6 +25,12 @@ Since 0.1.3:
 - **Change job:** if you have not unlocked a mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear.
 - XI Forever's own menu windows keep their words. Only chat lines change.
 
+## Report a problem
+
+Found a problem? Open an issue: https://github.com/SirTanta/squads-revamped-releases/issues
+
+Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+
 ## How this release was checked
 
 1. Offline tests.
@@ -51,6 +57,10 @@ Squads is one add-on of TantaSuite, a small box of optional add-ons.
 
 - [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
 - [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+
+## Source code
+
+The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 
 ## Credit and licence
 

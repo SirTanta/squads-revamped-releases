@@ -62,6 +62,12 @@ Keep the unpacked folder: the way back is in its setup. More in the wiki: [Insta
 
 More: [Known issues](https://github.com/SirTanta/squads-revamped-releases/wiki/Known-issues).
 
+## Report a problem
+
+Found a problem? Open an issue: https://github.com/SirTanta/squads-revamped-releases/issues
+
+Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+
 ## How each release is checked
 
 1. Offline tests.
@@ -86,6 +92,10 @@ Squads is one add-on of TantaSuite, a small box of optional add-ons.
 My goal is fewer, more careful updates that don't break your game, so you rarely need Rollback. It's there if you do.
 
 TantaSuite is a one-person project. That's why updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
+
+## Source code
+
+The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download in the [releases of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 
 ## Credit and licence
 
